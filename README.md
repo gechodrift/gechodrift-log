@@ -1,3 +1,6 @@
+# Status
+[![Netlify Status](https://api.netlify.com/api/v1/badges/6b368ffe-ff0d-454c-bbdf-4f026e7db907/deploy-status)](https://app.netlify.com/projects/gechodrift/deploys)
+
 ## Copyright Notice
 
 All original artwork, writing, and log entries in this repository are © 2025 Christopher (gechodrift). All rights reserved.
